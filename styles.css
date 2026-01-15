@@ -1,0 +1,22 @@
+/* Estilos base */
+body { font-family: 'Segoe UI', sans-serif; background-color: #f0f2f5; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+.container { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); width: 350px; text-align: center; }
+
+/* Utilitários */
+.hidden { display: none; }
+.erro { color: #d9534f; margin-top: 15px; font-weight: bold; }
+
+/* Inputs e Botões */
+.input-group { margin: 20px 0; font-size: 1.5rem; }
+input { padding: 10px; width: 120px; border: 2px solid #ddd; border-radius: 8px; text-align: center; }
+
+button { cursor: pointer; border: none; border-radius: 8px; padding: 12px; width: 100%; font-weight: bold; transition: 0.3s; }
+.btn-confirmar { background-color: #007bff; color: white; }
+.btn-confirmar:hover { background-color: #0056b3; }
+.btn-voltar { background-color: #6c757d; color: white; margin-top: 20px; }
+.btn-voltar:hover { background-color: #5a6268; }
+
+/* Comprovante Estilo Ticket */
+.comprovante { background: #fffdf0; border: 1px dashed #ccc; padding: 15px; text-align: left; color: #333; }
+.comprovante h3 { text-align: center; margin-top: 0; color: #28a745; }
+.footer-ticket { font-size: 0.8rem; text-align: center; color: #777; margin-bottom: 0; }

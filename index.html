@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parquímetro Digital</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🅿️ Parquímetro Digital</h1>
+
+        <div id="tela-entrada">
+            <p>Insira o valor para permanência:</p>
+            <div class="input-group">
+                <span>R$</span>
+                <input type="number" id="valorInput" step="0.01" placeholder="0,00">
+            </div>
+            <button class="btn-confirmar" onclick="executarPagamento()">Confirmar Pagamento</button>
+        </div>
+
+        <div id="tela-comprovante" class="hidden">
+            <div class="comprovante">
+                <h3>✅ Pagamento Confirmado</h3>
+                <hr>
+                <div id="detalhes-pagamento"></div>
+                <hr>
+                <p class="footer-ticket">Tenha um bom dia!</p>
+            </div>
+            <button class="btn-voltar" onclick="voltarParaInicio()">Nova Operação</button>
+        </div>
+
+        <div id="mensagem-erro" class="erro"></div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
