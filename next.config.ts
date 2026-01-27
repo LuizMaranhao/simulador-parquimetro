@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* Adicione opções permitidas aqui se necessário */
+  /* Mantenha vazio para evitar chaves não reconhecidas */
 };
 
 export default nextConfig;
